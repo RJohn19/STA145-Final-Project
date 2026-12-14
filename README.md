@@ -10,4 +10,4 @@ Only the data needed for these two variables are included in the CSV file. All 5
 
 ## How to Run the Analysis
 
-Download `data.csv` and the `.R` script from this repository. Save both files in the same folder on ELSA, set that folder as the working directory, and run the script in R. The script creates the descriptive statistics, regression results, and graphs. No additional R packages are needed.
+Download the data.csv file and the R script from this repository. Save both files in the same folder on ELSA and set that folder as your working directory. Make sure the readr and psych packages are installed before running the script. The script produces descriptive statistics, regression results, a scatterplot, a residual plot, and a histogram.
